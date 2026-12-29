@@ -1,13 +1,17 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/room-dark.svg">
   <img src="assets/room-light.svg" width="100%" alt="Jatin Bansal. Something small annoys me. Then I lose a weekend fixing it. A drawing of a desk with a laptop, a phone, a stack of paper and a blinking router. It is night in the room when GitHub is in dark mode.">
 </picture>
+</p>
+
+By day I'm an Engineering Lead at [Pluang](https://pluang.com), writing Java for the systems behind its crypto exchange and trading platform. The rest of this page is what happens after hours.
 
 ### It started with Jenkins
 
 I was tired of opening it in a browser, and Claude couldn't use it at all. The official command line tool is a Java program that takes [about 600 ms to check your login](https://github.com/jatinbansal1998/jenkins-cli#performance).
 
-So I wrote [jenkins-cli](https://github.com/jatinbansal1998/jenkins-cli) in Rust. It takes 15. And yes, I write Java for a living.
+So I wrote [jenkins-cli](https://github.com/jatinbansal1998/jenkins-cli) in Rust. It takes 15. Sorry, Java.
 
 ### Small thank-yous
 
@@ -17,7 +21,5 @@ I use a lot of free tools that other people build and look after. When something
 - [gogcli](https://github.com/openclaw/gogcli) brings Gmail to the terminal. My bigger searches kept hitting Gmail's rate limit. [The fix](https://github.com/openclaw/gogcli/pull/1257)
 
 Thank you to the maintainers, for the tools and for taking the time to review my patches.
-
-By day I lead backend engineering at Pluang.
 
 [Resume](https://resume.jatinbansal.com) · [Blog](https://jatinbansal.com) · [LinkedIn](https://www.linkedin.com/in/bansal-jatin) · [X](https://x.com/jatinbansal1998) · [Email](mailto:contact@jatinbansal.com)

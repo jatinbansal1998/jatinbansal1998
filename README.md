@@ -13,6 +13,16 @@ I was tired of opening it in a browser, and Claude couldn't use it at all. The o
 
 So I wrote [jenkins-cli](https://github.com/jatinbansal1998/jenkins-cli) in Rust. It takes 15. Sorry, Java.
 
+### Then I kept repeating myself
+
+Mostly to coding agents. So I wrote down how I like to work, as [skills](https://github.com/jatinbansal1998/skills) that Claude Code, Codex and other agents can load.
+
+- [Making things faster](https://github.com/jatinbansal1998/skills/tree/main/optimize-repo): measure first, fix one bottleneck at a time, and show the numbers.
+- [Testing](https://github.com/jatinbansal1998/skills/tree/main/writing-tests): run the real thing and don't mock your own code. A test that can't fail proves nothing.
+- [Rules that stick](https://github.com/jatinbansal1998/skills/tree/main/enforce-rules): if a written rule keeps getting broken, it needs a check, not better wording.
+- [Agent retros](https://github.com/jatinbansal1998/skills/tree/main/agent-retrospective): agents go back through their old sessions and find the mistakes they keep repeating.
+- [Sudo without the password](https://github.com/jatinbansal1998/skills/tree/main/sudo-handoff): the agent writes the script, I run one line, and it reads the result itself.
+
 ### Small thank-yous
 
 I use a lot of free tools that other people build and look after. When something broke for me, I tried to send a fix back.

@@ -1,57 +1,16 @@
-# 👋 Hi, I'm Jatin Bansal
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/room-dark.svg">
+  <img src="assets/room-light.svg" width="100%" alt="Jatin Bansal. Something small annoys me. Then I lose a weekend fixing it. A drawing of a desk with a laptop, a phone, a stack of bills and a blinking router. It is night in the room when GitHub is in dark mode.">
+</picture>
 
-🎯 Engineering Lead @ Pluang  
-💡 Distributed Systems | Backend Engineering
+| What annoyed me | What I did about it |
+| :-- | :-- |
+| Opening Jenkins in a browser | [jenkins-cli](https://github.com/jatinbansal1998/jenkins-cli) |
+| Telling coding agents the same thing twice | [skills](https://github.com/jatinbansal1998/skills) |
+| Every dashboard looking different | [siyahi](https://github.com/jatinbansal1998/siyahi) |
+| Leaving the terminal to check Kite | [zerodha-kite-cli](https://github.com/jatinbansal1998/zerodha-kite-cli) |
+| A folder of unsorted medical bills | [medical-bills-organiser](https://github.com/jatinbansal1998/medical-bills-organiser) |
+| WhatsApp Web at night | [A dark mode extension](https://github.com/jatinbansal1998/whatsapp-web-dark-mode). Then WhatsApp added its own. |
+| Media controls vanishing from the Touch Bar | [A script you double-click](https://github.com/jatinbansal1998/MacBook-Pro-TouchBar-Media-Controls). Then Apple removed the Touch Bar. |
 
----
-
-I’m a backend engineer who loves building high-performance systems, simplifying complexity, and scaling products that matter. Currently leading backend initiatives at Pluang — from crypto exchanges to LLM-powered internal tools.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bansal-jatin)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jatinbansal1998)
-[![Blog](https://img.shields.io/badge/Blog-blog.jatinbansal.com-orange?style=for-the-badge&logo=ghost&logoColor=white)](https://blog.jatinbansal.com)
-[![Email](https://img.shields.io/badge/Email-contact@jatinbansal.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@jatinbansal.com)
-
-<!--
-[![@jatinbansal's Holopin board](https://holopin.io/api/user/board?user=jatinbansal)](https://holopin.io/@jatinbansal)
--->
-
----
-
-## 🛠 Tech Stack
-
-### 💻 Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-
-### 🧱 Frameworks
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-
-### 🏗 Infrastructure & Databases
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### ☁️ Cloud & Monitoring
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![New Relic](https://img.shields.io/badge/New%20Relic-008C99?style=for-the-badge&logo=new-relic&logoColor=white)
-
----
-
-## 🚀 Projects
-
-- [jenkins-cli-ts](https://github.com/jatinbansal1998/jenkins-cli-ts) - TypeScript CLI project for working with Jenkins.
-- [zerodha-kite-cli](https://github.com/jatinbansal1998/zerodha-kite-cli) - CLI project for Zerodha Kite workflows.
-
----
-
-## ✍️ Blog
-
-I write about system design, distributed systems, and engineering insights over at  
-📰 [blog.jatinbansal.com](https://blog.jatinbansal.com)
-
----
+By day I lead backend engineering at Pluang. I write at [jatinbansal.com](https://jatinbansal.com), and I'm on [LinkedIn](https://www.linkedin.com/in/bansal-jatin) and [X](https://x.com/jatinbansal1998). Or just [email me](mailto:contact@jatinbansal.com).

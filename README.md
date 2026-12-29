@@ -19,7 +19,9 @@ Mostly to coding agents. So I wrote down how I like to work, as [skills](https:/
 
 - [Making things faster](https://github.com/jatinbansal1998/skills/tree/main/optimize-repo): measure first, fix one bottleneck at a time, and show the numbers.
 - [Testing](https://github.com/jatinbansal1998/skills/tree/main/writing-tests): run the real thing and don't mock your own code. A test that can't fail proves nothing.
-- [Pull requests](https://github.com/jatinbansal1998/skills/tree/main/github-pr): keep them short, and start with why.
+- [Rules that stick](https://github.com/jatinbansal1998/skills/tree/main/enforce-rules): if a written rule keeps getting broken, it needs a check, not better wording.
+- [Agent retros](https://github.com/jatinbansal1998/skills/tree/main/agent-retrospective): agents go back through their old sessions and find the mistakes they keep repeating.
+- [Sudo without the password](https://github.com/jatinbansal1998/skills/tree/main/sudo-handoff): the agent writes the script, I run one line, and it reads the result itself.
 
 ### Small thank-yous
 

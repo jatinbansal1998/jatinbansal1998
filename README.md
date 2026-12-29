@@ -13,6 +13,10 @@ I was tired of opening it in a browser, and Claude couldn't use it at all. The o
 
 So I wrote [jenkins-cli](https://github.com/jatinbansal1998/jenkins-cli) in Rust. It takes 15. Sorry, Java.
 
+### Then I kept repeating myself
+
+I was telling coding agents the same things over and over: keep the PR short, prove it works, don't ask for sudo. So I wrote them down once, as [skills](https://github.com/jatinbansal1998/skills) that Claude Code, Codex and other agents can load.
+
 ### Small thank-yous
 
 I use a lot of free tools that other people build and look after. When something broke for me, I tried to send a fix back.

@@ -15,7 +15,11 @@ So I wrote [jenkins-cli](https://github.com/jatinbansal1998/jenkins-cli) in Rust
 
 ### Then I kept repeating myself
 
-I was telling coding agents the same things over and over: keep the PR short, prove it works, don't ask for sudo. So I wrote them down once, as [skills](https://github.com/jatinbansal1998/skills) that Claude Code, Codex and other agents can load.
+Mostly to coding agents. So I wrote down how I like to work, as [skills](https://github.com/jatinbansal1998/skills) that Claude Code, Codex and other agents can load.
+
+- [Making things faster](https://github.com/jatinbansal1998/skills/tree/main/optimize-repo): measure first, fix one bottleneck at a time, and show the numbers.
+- [Testing](https://github.com/jatinbansal1998/skills/tree/main/writing-tests): run the real thing and don't mock your own code. A test that can't fail proves nothing.
+- [Pull requests](https://github.com/jatinbansal1998/skills/tree/main/github-pr): keep them short, and start with why.
 
 ### Small thank-yous
 
